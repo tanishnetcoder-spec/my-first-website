@@ -1,0 +1,161 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    width: 100%;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    background-color: cadetblue;
+}
+
+.navbar .navlinks ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+a {
+    text-decoration: none;
+    color: orangered;
+}
+
+.image {
+    width: 500px;
+    height: 100px;
+}
+
+.button {
+    background-color: #4caf50;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    padding: 10px 20px;
+
+
+}
+
+.hero {
+    background-image: url(image/bg.70c7fc62f19b1932f5eb.png);
+    height: 70vh;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 50px;
+
+    text-align: center;
+}
+
+.hero h2 {
+
+    color: white;
+    font-size: 50px;
+    text-align: center;
+    padding-top: 100px;
+}
+
+.hero p {
+    color: white;
+    text-align: center;
+
+
+}
+
+.hero h2,
+p {
+    text-align: center;
+}
+
+.mybutton button {
+
+    color: rgb(12, 11, 11);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3 ease;
+}
+
+.trip {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    margin: auto;
+}
+
+.trip h2,
+p {
+    text-align: left;
+}
+
+.trip img {
+
+    width: 246px;
+    height: 355px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.name {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+
+}
+
+
+
+.bgimg-container {
+    background-image: url(https://andtour-react.netlify.app/static/media/big-img.b56e4b126d8cdc425c95.png);
+    background-repeat: no-repeat;
+    background-position: top center;
+    display: flex;
+   
+   flex-wrap: wrap;
+    
+    color: white;
+    font-size: 2px;
+}
+    
+.container{
+  display: flex;
+  justify-content:center;
+  padding-left: 50px;
+  color: blue;
+  font-weight: 40px; 
+  font-size: large;
+}
+
+.main{
+display: flex;
+justify-content: center;
+margin-top: 20px;
+
+}
+
+.button-section button{
+  
+   border-radius:20px;
+margin-left: 40%;
+
+
+}
+
+
+.herobuttons{
+    width: 30%;
+    margin: auto;
+    padding: 20px;
+    
+}
+
+
+
